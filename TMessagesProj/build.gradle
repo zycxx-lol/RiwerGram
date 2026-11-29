@@ -255,7 +255,8 @@ def getProps(String propName) {
         return "";
     }
 }
-apply plugin: 'com.google.gms.google-services'
+// EraGram: disabled until own Firebase project is added (Telegram's google-services.json doesn't match org.erasoft)
+// apply plugin: 'com.google.gms.google-services'
 
 task checkVisibility {
     doFirst {
